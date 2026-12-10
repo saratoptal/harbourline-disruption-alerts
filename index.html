@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Harbourline – disruption prototype</title>
+  <link rel="stylesheet" href="tokens/m3.css">
+  <link rel="stylesheet" href="tokens/css/light-mc.css">
+  <link rel="stylesheet" href="tokens/css/light-hc.css">
+  <link rel="stylesheet" href="tokens/css/dark.css">
+  <link rel="stylesheet" href="tokens/css/dark-mc.css">
+  <link rel="stylesheet" href="tokens/css/dark-hc.css">
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="ios-sim.css">
+</head>
+<body>
+  <div class="stage">
+    <details class="controls" id="controls" open>
+      <summary class="md-typescale-title-small">Prototype controls (not part of the design)</summary>
+      <div class="controls__body">
+        <fieldset>
+          <legend class="md-typescale-label-large">Scenario</legend>
+          <label><input type="radio" name="preset" value="normal"> No disruption</label>
+          <label><input type="radio" name="preset" value="affected"> Affected, alternatives ready</label>
+          <label><input type="radio" name="preset" value="noalt"> Affected, no alternative yet</label>
+          <label><input type="radio" name="preset" value="switched"> Switched to an alternative</label>
+          <label><input type="radio" name="preset" value="ended"> Disruption ended</label>
+          <label><input type="radio" name="preset" value="restoredEarly"> Service restored, before departure</label>
+          <label><input type="radio" name="preset" value="restored"> Service restored, after departure</label>
+        </fieldset>
+        <fieldset>
+          <legend class="md-typescale-label-large">Disruption alerts setting</legend>
+          <label><input type="radio" name="ctl-notif" value="push"> Push</label>
+          <label><input type="radio" name="ctl-notif" value="inapp"> In-app only</label>
+          <label><input type="radio" name="ctl-notif" value="off"> Off</label>
+        </fieldset>
+        <label><input type="checkbox" name="ctl-perm"> Phone notifications denied</label>
+        <fieldset>
+          <legend class="md-typescale-label-large">Original trip status</legend>
+          <label><input type="radio" name="ctl-orig" value="cancelled"> Cancelled</label>
+          <label><input type="radio" name="ctl-orig" value="delayed"> Delayed, still running</label>
+        </fieldset>
+        <label class="md-typescale-label-large">Colour theme
+          <select id="theme">
+            <option value="light">Light (default)</option>
+            <option value="light-medium-contrast">Light, medium contrast</option>
+            <option value="light-high-contrast">Light, high contrast</option>
+            <option value="dark">Dark</option>
+            <option value="dark-medium-contrast">Dark, medium contrast</option>
+            <option value="dark-high-contrast">Dark, high contrast</option>
+          </select>
+        </label>
+        <button type="button" class="btn btn--tonal" data-action="show-push" id="show-push">Start on the lock screen (push in 3 s)</button>
+        <p class="md-typescale-body-small controls__note">Assumption (open question 7): with alerts off there is no push and no badge, but the trip card on Home still shows its state.</p>
+      </div>
+    </details>
+    <div class="device"><span class="device__btn device__btn--mute" aria-hidden="true"></span><span class="device__btn device__btn--vol1" aria-hidden="true"></span><span class="device__btn device__btn--vol2" aria-hidden="true"></span><span class="device__btn device__btn--power" aria-hidden="true"></span><main class="phone" id="phone" aria-label="Phone screen"></main></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
