@@ -1,4 +1,4 @@
-/* Prototype styles. Every colour, size and radius comes from tokens/m3.css. */
+/* Prototype styles. Every colour, size and radius comes from m3.css. */
 :root {
   /* Prototype chrome only (the phone frame), built from the 4dp grid. */
   --proto-phone-width: calc(var(--md-sys-spacing-1) * 90);

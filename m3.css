@@ -1,9 +1,9 @@
 /*
  * Prototype: Material Design 3 tokens.
  *
- * COLOUR     Imported from css/light.css as provided (light theme, default).
+ * COLOUR     Imported from light.css as provided (light theme, default).
  *            The class `light` on <html> switches it on. The contrast themes stay
- *            in css/ for the accessibility check: light-mc.css (.light-medium-contrast),
+ *            alongside it for the accessibility check: light-mc.css (.light-medium-contrast),
  *            light-hc.css (.light-high-contrast), dark.css (.dark), dark-mc.css, dark-hc.css.
  *
  * NON-COLOUR The type scale, shape, elevation and motion values below are the
@@ -14,7 +14,7 @@
  * USE        <html class="light"> and link this file. No hard-coded colours,
  *            sizes or radii anywhere else.
  */
-@import url("css/light.css");
+@import url("light.css");
 
 :root {
   /* ---------- Typeface ---------- */
